@@ -1,0 +1,185 @@
+period_type,year,month,area,visits,median_wait_min,p90_wait_min,median_stay_min,p90_stay_min
+annual,2022,,Sweden,1794394,63,239,257,569
+annual,2023,,Sweden,1822530,63,236,257,567
+annual,2024,,Sweden,1819503,60,232,253,551
+annual,2025,,Sweden,1868325,61,236,256,556
+annual,2022,,Blekinge,23589,82,230,250,464
+annual,2023,,Blekinge,24221,72,210,237,456
+annual,2024,,Blekinge,25119,81,233,250,474
+annual,2025,,Blekinge,25832,63,208,248,488
+annual,2022,,Dalarna,55661,65,201,240,463
+annual,2023,,Dalarna,56338,62,193,242,472
+annual,2024,,Dalarna,57458,62,194,236,465
+annual,2025,,Dalarna,57186,61,198,235,465
+annual,2022,,Gotland,19023,62,209,221,405
+annual,2023,,Gotland,19413,62,210,220,411
+annual,2024,,Gotland,19536,50,174,194,362
+annual,2025,,Gotland,19796,46,175,186,353
+annual,2022,,Gävleborg,37675,59,198,233,446
+annual,2023,,Gävleborg,44751,66,227,254,479
+annual,2024,,Gävleborg,44913,56,201,249,474
+annual,2025,,Gävleborg,62491,52,186,240,474
+annual,2022,,Halland,62470,72,215,252,473
+annual,2023,,Halland,64129,73,218,260,482
+annual,2024,,Halland,64357,71,219,257,483
+annual,2025,,Halland,65351,80,250,276,520
+annual,2022,,Jämtland Härjedalen,24658,60,219,249,520
+annual,2023,,Jämtland Härjedalen,25617,60,228,259,601
+annual,2024,,Jämtland Härjedalen,23229,59,217,236,467
+annual,2025,,Jämtland Härjedalen,24934,63,227,240,468
+annual,2022,,Jönköping,71385,51,172,201,395
+annual,2023,,Jönköping,70765,50,164,194,376
+annual,2024,,Jönköping,69556,44,140,184,350
+annual,2025,,Jönköping,70876,44,135,182,343
+annual,2022,,Kalmar,52328,52,169,199,392
+annual,2023,,Kalmar,52966,51,150,191,367
+annual,2024,,Kalmar,52132,50,152,192,372
+annual,2025,,Kalmar,53891,51,161,197,383
+annual,2022,,Kronoberg,39852,59,212,234,445
+annual,2023,,Kronoberg,40054,54,216,229,445
+annual,2024,,Kronoberg,37645,58,231,239,460
+annual,2025,,Kronoberg,39300,67,261,253,489
+annual,2022,,Norrbotten,52823,41,166,236,534
+annual,2023,,Norrbotten,53818,41,178,237,575
+annual,2024,,Norrbotten,51838,41,184,240,605
+annual,2025,,Norrbotten,63993,43,194,254,1012
+annual,2022,,Skåne,215244,81,275,305,804
+annual,2023,,Skåne,211880,76,257,292,807
+annual,2024,,Skåne,214611,75,267,292,750
+annual,2025,,Skåne,210786,77,270,297,738
+annual,2022,,Stockholm,335996,61,330,318,731
+annual,2023,,Stockholm,343184,62,313,309,686
+annual,2024,,Stockholm,353055,53,270,285,605
+annual,2025,,Stockholm,362571,50,267,286,602
+annual,2022,,Södermanland,70408,56,192,247,478
+annual,2023,,Södermanland,71851,54,197,244,482
+annual,2024,,Södermanland,72849,55,207,251,494
+annual,2025,,Södermanland,73827,61,214,263,505
+annual,2022,,Uppsala,54037,79,290,314,928
+annual,2023,,Uppsala,61095,71,264,297,844
+annual,2024,,Uppsala,59745,71,261,295,808
+annual,2025,,Uppsala,62396,65,227,289,708
+annual,2022,,Värmland,55165,52,203,231,457
+annual,2023,,Värmland,54991,54,215,238,494
+annual,2024,,Värmland,59692,52,219,237,502
+annual,2025,,Värmland,61269,52,213,228,490
+annual,2022,,Västerbotten,49347,46,152,227,444
+annual,2023,,Västerbotten,48888,46,149,230,460
+annual,2024,,Västerbotten,51031,47,152,234,473
+annual,2025,,Västerbotten,55228,60,198,248,473
+annual,2022,,Västernorrland,60552,,,241,463
+annual,2023,,Västernorrland,61857,,,240,460
+annual,2024,,Västernorrland,63167,,,238,465
+annual,2025,,Västernorrland,61906,58,204,251,486
+annual,2022,,Västmanland,61855,42,155,208,412
+annual,2023,,Västmanland,62427,44,153,204,401
+annual,2024,,Västmanland,62871,46,163,206,404
+annual,2025,,Västmanland,62982,48,166,208,406
+annual,2022,,Västra Götaland,284309,77,274,264,561
+annual,2023,,Västra Götaland,282131,80,279,272,589
+annual,2024,,Västra Götaland,263761,85,300,280,609
+annual,2025,,Västra Götaland,265289,89,316,282,628
+annual,2022,,Örebro,72082,65,205,236,461
+annual,2023,,Örebro,75111,61,201,235,454
+annual,2024,,Örebro,74989,59,199,231,445
+annual,2025,,Örebro,75992,57,193,231,451
+annual,2022,,Östergötland,95935,61,216,238,483
+annual,2023,,Östergötland,97043,61,227,246,513
+annual,2024,,Östergötland,97949,53,196,236,508
+annual,2025,,Östergötland,92429,52,203,239,498
+monthly,2022,1,Sweden,145684,61,229,254,546
+monthly,2022,2,Sweden,138739,63,235,255,548
+monthly,2022,3,Sweden,150543,60,224,248,521
+monthly,2022,4,Sweden,146971,63,235,250,535
+monthly,2022,5,Sweden,155217,65,241,250,542
+monthly,2022,6,Sweden,152758,65,247,257,575
+monthly,2022,7,Sweden,149465,62,234,256,591
+monthly,2022,8,Sweden,152537,64,242,254,577
+monthly,2022,9,Sweden,148162,64,238,259,573
+monthly,2022,10,Sweden,152259,64,245,263,588
+monthly,2022,11,Sweden,148368,63,242,264,594
+monthly,2022,12,Sweden,153691,67,255,277,642
+monthly,2023,1,Sweden,151897,61,235,262,580
+monthly,2023,2,Sweden,137532,61,228,256,552
+monthly,2023,3,Sweden,156800,64,234,257,558
+monthly,2023,4,Sweden,148996,65,241,257,563
+monthly,2023,5,Sweden,158092,65,244,254,553
+monthly,2023,6,Sweden,153283,63,238,254,562
+monthly,2023,7,Sweden,152200,59,220,245,544
+monthly,2023,8,Sweden,153940,60,227,246,543
+monthly,2023,9,Sweden,152469,64,241,257,562
+monthly,2023,10,Sweden,154807,62,232,257,567
+monthly,2023,11,Sweden,148992,63,239,265,599
+monthly,2023,12,Sweden,153522,66,252,271,615
+monthly,2024,1,Sweden,155508,64,251,269,609
+monthly,2024,2,Sweden,145525,63,243,260,567
+monthly,2024,3,Sweden,148498,59,224,247,531
+monthly,2024,4,Sweden,146731,60,231,249,533
+monthly,2024,5,Sweden,155872,63,239,250,542
+monthly,2024,6,Sweden,149260,59,228,248,545
+monthly,2024,7,Sweden,152186,56,214,245,550
+monthly,2024,8,Sweden,154718,59,228,247,543
+monthly,2024,9,Sweden,152259,62,232,253,549
+monthly,2024,10,Sweden,155374,59,227,253,539
+monthly,2024,11,Sweden,148511,60,229,255,548
+monthly,2024,12,Sweden,155061,62,238,257,555
+monthly,2025,1,Sweden,160238,63,246,262,583
+monthly,2025,2,Sweden,141500,61,236,259,568
+monthly,2025,3,Sweden,155560,62,239,261,566
+monthly,2025,4,Sweden,152527,63,244,260,564
+monthly,2025,5,Sweden,155905,61,236,253,544
+monthly,2025,6,Sweden,155326,62,240,255,560
+monthly,2025,7,Sweden,157844,57,222,249,556
+monthly,2025,8,Sweden,159165,61,237,250,543
+monthly,2025,9,Sweden,157406,61,235,254,536
+monthly,2025,10,Sweden,160209,59,231,256,547
+monthly,2025,11,Sweden,151569,58,225,254,543
+monthly,2025,12,Sweden,161076,61,237,260,562
+monthly,2022,1,Västra Götaland,22939,70,246,253,510
+monthly,2022,2,Västra Götaland,21669,70,257,253,519
+monthly,2022,3,Västra Götaland,23968,70,240,243,485
+monthly,2022,4,Västra Götaland,23616,77,271,257,530
+monthly,2022,5,Västra Götaland,24765,80,281,259,543
+monthly,2022,6,Västra Götaland,24291,78,291,265,579
+monthly,2022,7,Västra Götaland,23307,79,289,269,601
+monthly,2022,8,Västra Götaland,24255,78,286,263,573
+monthly,2022,9,Västra Götaland,23592,79,267,271,567
+monthly,2022,10,Västra Götaland,23927,80,283,275,583
+monthly,2022,11,Västra Götaland,23598,81,281,274,597
+monthly,2022,12,Västra Götaland,24382,83,300,289,674
+monthly,2023,1,Västra Götaland,23596,75,267,275,598
+monthly,2023,2,Västra Götaland,21777,77,273,271,583
+monthly,2023,3,Västra Götaland,24799,80,268,270,594
+monthly,2023,4,Västra Götaland,23572,88,297,278,596
+monthly,2023,5,Västra Götaland,24709,85,298,271,582
+monthly,2023,6,Västra Götaland,23940,79,298,272,605
+monthly,2023,7,Västra Götaland,23167,74,261,259,558
+monthly,2023,8,Västra Götaland,23941,80,277,266,565
+monthly,2023,9,Västra Götaland,23614,82,291,272,598
+monthly,2023,10,Västra Götaland,23487,77,249,266,566
+monthly,2023,11,Västra Götaland,22711,79,269,277,590
+monthly,2023,12,Västra Götaland,22818,87,298,293,639
+monthly,2024,1,Västra Götaland,23000,85,314,300,677
+monthly,2024,2,Västra Götaland,21326,85,306,286,631
+monthly,2024,3,Västra Götaland,21673,81,280,272,584
+monthly,2024,4,Västra Götaland,21420,81,294,276,590
+monthly,2024,5,Västra Götaland,22956,91,318,280,599
+monthly,2024,6,Västra Götaland,21684,86,306,279,624
+monthly,2024,7,Västra Götaland,21990,81,293,280,627
+monthly,2024,8,Västra Götaland,22290,85,307,276,603
+monthly,2024,9,Västra Götaland,22012,89,299,279,600
+monthly,2024,10,Västra Götaland,22473,83,292,274,588
+monthly,2024,11,Västra Götaland,21070,83,292,276,589
+monthly,2024,12,Västra Götaland,21867,88,298,279,596
+monthly,2025,1,Västra Götaland,22921,92,319,293,666
+monthly,2025,2,Västra Götaland,20141,87,299,282,615
+monthly,2025,3,Västra Götaland,22030,88,307,282,622
+monthly,2025,4,Västra Götaland,21908,91,311,285,631
+monthly,2025,5,Västra Götaland,22390,88,315,276,603
+monthly,2025,6,Västra Götaland,21876,91,327,285,679
+monthly,2025,7,Västra Götaland,21992,85,314,278,637
+monthly,2025,8,Västra Götaland,22351,92,332,279,635
+monthly,2025,9,Västra Götaland,22317,90,313,276,592
+monthly,2025,10,Västra Götaland,23018,89,314,286,621
+monthly,2025,11,Västra Götaland,21499,84,298,276,600
+monthly,2025,12,Västra Götaland,22846,92,338,284,641

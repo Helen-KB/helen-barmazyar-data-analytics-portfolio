@@ -1,0 +1,58 @@
+{
+  "source": "https://sdb.socialstyrelsen.se/if_avt_manad/",
+  "retrieved_at_utc": "2026-12-16T10:06:48.356667+00:00",
+  "selection": {
+    "ARMANAD_IND": [
+      "AR"
+    ],
+    "IND": [
+      "1",
+      "3",
+      "4",
+      "6",
+      "7"
+    ],
+    "KON": [
+      "3"
+    ],
+    "AGI": [
+      "7"
+    ],
+    "DIAGR": [
+      "1"
+    ],
+    "INSKRIVEN": [
+      "3"
+    ],
+    "AR": [
+      "2022",
+      "2023",
+      "2024",
+      "2025"
+    ]
+  },
+  "areas": {
+    "o_0_1": "Riket",
+    "o_10_1": "Blekinge",
+    "o_20_1": "Dalarna",
+    "o_9_1": "Gotland",
+    "o_21_1": "Gävleborg",
+    "o_13_1": "Halland",
+    "o_23_1": "Jämtland Härjedalen",
+    "o_6_1": "Jönköping",
+    "o_8_1": "Kalmar",
+    "o_7_1": "Kronoberg",
+    "o_25_1": "Norrbotten",
+    "o_12_1": "Skåne",
+    "o_1_1": "Stockholm",
+    "o_4_1": "Södermanland",
+    "o_3_1": "Uppsala",
+    "o_17_1": "Värmland",
+    "o_24_1": "Västerbotten",
+    "o_22_1": "Västernorrland",
+    "o_19_1": "Västmanland",
+    "o_14_1": "Västra Götaland",
+    "o_18_1": "Örebro",
+    "o_5_1": "Östergötland"
+  }
+}
