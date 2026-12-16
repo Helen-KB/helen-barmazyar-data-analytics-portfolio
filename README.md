@@ -8,10 +8,11 @@ Welcome to my data analytics portfolio. My background in business administration
 
 ## Project overview
 
-This portfolio documents my academic and internship experience. The featured research case study is available below. Additional reproducible coursework will be added after review.
+This portfolio documents my academic and internship experience, plus a reproducible AI-assisted business analytics learning project.
 
 | Project | Focus | Tools / methods | Status |
 | --- | --- | --- | --- |
+| [E-commerce Revenue & Returns Analysis](projects/retail-revenue-analysis/README.md) | Real UCI retail data; sales KPIs, cancellations, market and customer analysis | Python, Pandas, SQLite, Matplotlib | Complete reproducible AI-assisted learning project |
 | [Electric truck charging in Europe](projects/electric-truck-charging/README.md) | Integrating charging infrastructure, pricing and electricity datasets | Python, Pandas, data cleaning, geospatial integration | [Public case study](projects/electric-truck-charging/README.md); code and data pending authorization |
 | Titanic dataset analysis | Data inspection, cleaning and exploratory analysis | Python, Pandas, visualization | Coursework; notebook to be reviewed |
 | REST Countries API | Retrieving and working with structured country data | REST, JSON, Postman | Coursework; sample code to be reviewed |

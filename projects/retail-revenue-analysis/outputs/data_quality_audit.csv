@@ -1,0 +1,7 @@
+step,rows_remaining,rows_removed_at_step
+Original rows,541909,0
+After exact duplicate removal,536641,5268
+After complete-month filter,511395,25246
+After merchandise stock-code filter,508500,2895
+After positive-price filter,506073,2427
+Eligible sales and cancellation lines,506073,0

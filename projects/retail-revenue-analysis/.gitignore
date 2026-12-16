@@ -1,0 +1,7 @@
+data/UCI_Online_Retail.csv
+data/online-retail.zip
+data/Online Retail.xlsx
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+outputs/retail.sqlite

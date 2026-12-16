@@ -1,0 +1,13 @@
+metric,value
+gross_sales_gbp,9632333.24
+cancellation_value_gbp,301809.8
+net_merchandise_value_gbp,9330523.44
+sales_orders,18957.0
+average_order_value_gbp,508.11485150604
+cancellation_value_pct,3.133298988729755
+identified_customers,4293.0
+repeat_customers,2742.0
+repeat_customer_pct,63.87141858839972
+sales_value_with_customer_id_pct,85.38948305737811
+raw_rows,541909.0
+eligible_lines,506073.0
