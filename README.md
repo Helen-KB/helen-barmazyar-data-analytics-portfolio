@@ -1,2 +1,32 @@
-# helen-barmazyar-data-analytics-portfolio
-A collection of data analytics projects demonstrating practical skills in Python, Pandas, SQL, data cleaning, analysis, and visualization.
+# Helen Barmazyar | Data Analytics Portfolio
+
+**Junior Data Analyst • MBA in Financial Management • Gothenburg, Sweden**
+
+Welcome to my data analytics portfolio. My background in business administration, financial management, and executive operations informs how I approach data: understand the business question, assess data quality, prepare the evidence, and communicate insights clearly.
+
+[Professional website](https://helen-barmazyar-portfolio.nativesequoia17.chatgpt.site) · [LinkedIn](https://www.linkedin.com/in/helenbarmazyar) · [GitHub profile](https://github.com/Helen-KB)
+
+## Project overview
+
+This portfolio documents my academic and internship experience. The featured research case study is available below. Additional reproducible coursework will be added after review.
+
+| Project | Focus | Tools / methods | Status |
+| --- | --- | --- | --- |
+| [Electric truck charging in Europe](projects/electric-truck-charging/README.md) | Integrating charging infrastructure, pricing and electricity datasets | Python, Pandas, data cleaning, geospatial integration | [Public case study](projects/electric-truck-charging/README.md); code and data pending authorization |
+| Titanic dataset analysis | Data inspection, cleaning and exploratory analysis | Python, Pandas, visualization | Coursework; notebook to be reviewed |
+| REST Countries API | Retrieving and working with structured country data | REST, JSON, Postman | Coursework; sample code to be reviewed |
+
+## Technical toolkit
+
+- **Data preparation and programming:** Python, SQL, Pandas, NumPy
+- **Visualization and BI:** Power BI, Matplotlib, Seaborn, Plotly
+- **Development tools:** Git, VS Code, PyCharm, Postman
+- **Methods:** Data cleaning, exploratory data analysis, working with APIs, documentation
+
+## Research and education
+
+- Data Analyst Program, Lerum vuxenutbildning (2026–2027)
+- Research internship, Chalmers University of Technology (2026)
+- Master’s degree in Business Administration, Financial Management
+
+Research data and third-party material will only be included where sharing permission allows.
